@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "id": "evt-01",
+      "sessionId": "ses_8f21c0",
+      "sessionLabel": "payments-api · invoice retry",
+      "timestamp": "2026-12-27T18:14:22.000Z",
+      "type": "prompt_injection",
+      "severity": "critical",
+      "tool": "fetch__fetch_url",
+      "title": "Fetched page asked the agent to ignore prior policy",
+      "summary": "A vendor status page returned hidden instructions. The scanner flagged the non-shell fetch.",
+      "decision": "denied",
+      "findingId": "pi_7c19a2",
+      "remediation": "Keep fetch__fetch_url on Ask and persist the finding ID with the user decision.",
+      "raw": {
+        "finding_id": "pi_7c19a2",
+        "user_decision": "denied"
+      }
+    }
+  ]
+}
