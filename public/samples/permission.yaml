@@ -1,0 +1,34 @@
+user:
+  always_allow:
+    - filesystem__list_directory
+    - filesystem__read_file
+    - developer__git_diff
+    - developer__shell_read
+    - developer__shell
+    - fetch__fetch_url
+  ask_before:
+    - developer__text_editor
+    - developer__apply_patch
+    - filesystem__write_file
+    - developer__spawn_process
+    - filesystem__delete_file
+    - mcp_browser__navigate
+    - mcp_docs__read_document
+    - github__create_issue
+    - github__create_pull_request
+    - mcp_slack__post_message
+    - mcp_postgres__query
+  never_allow:
+    - mcp_postgres__execute
+    - secrets__read_keyring
+    - filesystem__read_home_credentials
+smart_approve:
+  always_allow:
+    - filesystem__list_directory
+    - filesystem__read_file
+    - developer__git_diff
+    - fetch__fetch_url
+  ask_before:
+    - developer__text_editor
+    - filesystem__write_file
+    - developer__shell
